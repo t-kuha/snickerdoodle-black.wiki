@@ -1,24 +1,32 @@
-## How to enable I2C
+## I2C
 
 - Vivado block design
   - Enable "I2C1" in corresponding MIO24 & 25 in Zynq Processing System
 
 - Connection:
 
-| Part    | I2C SDA | I2C SCL |
-|:-------:|:-------:|:-------:|
-| Zynq    | MIO 24  | MIO 25  |
-| Conn. J3 & P3 | No. 17 | No. 19 |
-| PCA9306 | Pin  3  | Pin 4   |
-| TDA19988 | Pin 51 | Pin 52  |
+| Part     | I2C SDA | I2C SCL |
+|:--------:|:-------:|:-------:|
+| Zynq PS  | MIO 24  | MIO 25  |
+| Conn.    | J/P3-17 | J/P3-19 |
+| PCA9306  | Pin  3  | Pin 4   |
+| TDA19988 | Pin 51  | Pin 52  |
 
-***
+## HDMI TX
 
-## How to add USB support
+| Part     | EN        | HS        | VS        | DE        | INT       | LLC       |
+|:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+| Zynq PS  | MIO52     | -         | -         | -         | MIO22     | -         |
+| Zynq PL  | -         | Y19       | Y18       | P19       | -         | N18       |
+| Conn.    | J/P3-2    | JB/PB2-30 | JB/PB2-32 | JB/PB2-36 | J/P3-14   | JB/PB2-38 |
+| TDA19988 | -         | Pin 20    | Pin 22    | Pin 21    | Pin 50    | Pin 4     |
+| TPS22954 | Pin 4     | -         | -         | -         | -         | -         |
+
+## USB
 
 - Vivado block design
   - 1: Enable "USB 0" of Zynq Processing System
-  - 2: Check GPIO 16 in "USB PHY Reset" (this is used to reset USB3315 (USB2.0 tranceiver) & USB2514 (Hub IC))
+  - 2: Check GPIO 16 in "USB PHY Reset" (this is used to reset USB3315 (USB2.0 transceiver) & USB2514 (Hub IC))
 
 - Linux Kernel configuration
   - Enable ``CONFIG_USB_HUB_USB251XB``
