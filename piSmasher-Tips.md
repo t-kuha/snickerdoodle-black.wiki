@@ -3,7 +3,7 @@
 - Vivado block design
   - Enable "I2C1" in corresponding MIO24 & 25 in Zynq Processing System
 
-- Connection:
+- Connections:
 
 | Part     | I2C SDA | I2C SCL |
 |:--------:|:-------:|:-------:|
@@ -11,16 +11,48 @@
 | Conn.    | J/P3-17 | J/P3-19 |
 | PCA9306  | Pin  3  | Pin 4   |
 | TDA19988 | Pin 51  | Pin 52  |
+| TDA19971 | Pin 27  | Pin 26  |
 
 ## HDMI TX
 
-| Part     | EN        | HS        | VS        | DE        | INT       | LLC       |
+- I2C address of TDA19988 (HDMI transmitter): 0x48
+
+- Control lines:
+
+| Part     | EN        | HS        | VS        | DE        | INT       | LLC (CLK) |
 |:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
 | Zynq PS  | MIO52     | -         | -         | -         | MIO22     | -         |
 | Zynq PL  | -         | Y19       | Y18       | P19       | -         | N18       |
 | Conn.    | J/P3-2    | JB/PB2-30 | JB/PB2-32 | JB/PB2-36 | J/P3-14   | JB/PB2-38 |
 | TDA19988 | -         | Pin 20    | Pin 22    | Pin 21    | Pin 50    | Pin 4     |
 | TPS22954 | Pin 4     | -         | -         | -         | -         | -         |
+
+## HDMI RX
+
+- I2C address of TDA19971 (HDMI receiver)
+  - HDMI Receiver Registers: 0x48
+  - Asynchronous Module Registers: 0x34
+
+- Control lines:
+
+| Part     | EN        | HS        | VS        | DE        | INT       | LLC (CLK) |
+|:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+| Zynq PS  | MIO53     | -         | -         | -         | MIO23     | -         |
+| Zynq PL  | -         | G17       | G18       | H17       | -         | H16       |
+| Conn.    | J/P3-4    | JA/PA1-32 | JA/PA1-30 | JA/PA1-36 | J/P3-12   | JA/PA1-38 |
+| TXS0108  | Pin 10    | -         | -         | -         | -         | -         |
+| TDA19971 | -         | Pin 28    | Pin 29    | Pin 30    | PIN 25    | Pin 31    |
+
+- Audio
+
+| Part     | SCLK      | LRCLK     | S0        | S1        | S2        | S3        |
+|:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+| Zynq PS  | -         | -         | -         | -         | -         | -         |
+| Zynq PL  | K14       | J14       | H18       | F17       | E17       | D18       |
+| Conn.    | JA/PA2-20 | JA/PA2-18 | JA/PA1-37 | JC/PC1-13 | JC/PC1-17 | JC/PC1-19 |
+| TXS0108  | Pin A/B6  | Pin A/B5  | Pin A/B4  | Pin A/B3  | Pin A/B2  | Pin A/B1  |
+| TDA19971 | Pin 66    | Pin 67    | Pin 68    | Pin 69    | PIN 70    | Pin 71    |
+
 
 ## USB
 
