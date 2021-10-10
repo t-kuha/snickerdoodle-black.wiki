@@ -15,7 +15,7 @@
 
 ## HDMI TX
 
-- I2C address of TDA19988 (HDMI transmitter): 0x48
+- I2C address of TDA19988 (HDMI transmitter): 0x72
 
 - Control lines:
 
