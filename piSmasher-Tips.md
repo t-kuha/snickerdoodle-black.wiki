@@ -1,3 +1,10 @@
+## Power State
+
+| Part     | POWER EN | POWER GOOD |
+|:--------:|:--------:|:----------:|
+| Zynq PS  | MIO 20   | MIO 21     |
+| Conn.    | J/P3-11  | J/P3-13    |
+
 ## I2C
 
 - Vivado block design
