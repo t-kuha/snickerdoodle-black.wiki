@@ -1,5 +1,7 @@
 ## Power State
 
+- Check if LED 3, 4, 6 & 9 are turned on
+
 | Part     | POWER EN | POWER GOOD |
 |:--------:|:--------:|:----------:|
 | Zynq PS  | MIO 20   | MIO 21     |
