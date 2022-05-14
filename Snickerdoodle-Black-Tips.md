@@ -12,7 +12,7 @@
 ### Device tree
 
   <details>
-    <summary>Add following entry:</summary>
+    <summary>Add the following entry:</summary>
 
   ```device-tree
   #include <dt-bindings/gpio/gpio.h>
@@ -74,7 +74,7 @@
 ### Device tree
 
   <details>
-    <summary>Add following entry:</summary>
+    <summary>Add the following entry:</summary>
 
   ```device-tree
   &qspi {
@@ -127,7 +127,7 @@
 | STM32   | PB12   | PB13   | PB14   | PB15   |
 
   <details>
-    <summary>Add following entry:</summary>
+    <summary>Add the following entry:</summary>
 
   ```device-tree
   &spi1 {
