@@ -7,6 +7,27 @@
 | Zynq PS  | MIO 20   | MIO 21     |
 | Conn.    | J/P3-11  | J/P3-13    |
 
+### Device tree
+
+  <details>
+    <summary>Add the following entry:</summary>
+
+  ```device-tree
+  / {
+      power_en_reg: fixed-regulator-powen {
+          compatible = "regulator-fixed";
+          regulator-name = "power-en-regulator";
+          gpio = <&gpio0 20 GPIO_ACTIVE_HIGH>;
+          regulator-min-microvolt = <1800000>;
+          regulator-max-microvolt = <1800000>;
+          startup-delay-us = <70000>;
+          regulator-always-on;
+          enable-active-high;
+      };
+  };
+  ```
+
+
 ## I2C
 
 - Vivado block design
