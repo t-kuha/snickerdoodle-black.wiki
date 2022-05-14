@@ -91,27 +91,6 @@
           reg = <0>;
           spi-max-frequency = <50000000>;
           m25p,fast-read;
-  
-          partition@bootloader {
-              label = "bootloader";
-              reg = <0x0 0xe0000>;
-          };
-          partition@env {
-              label = "env";
-              reg = <0xe0000 0x20000>;
-          };
-          partition@linux {
-              label = "linux";
-              reg = <0x100000 0x500000>;
-          };
-          partition@devicetree {
-              label = "devicetree";
-              reg = <0x600000 0x620000>;
-          };
-          partition@rootfs {
-              label = "rootfs";
-              reg = <0x620000 0x9e0000>;
-          };
       };
   };
   ```
