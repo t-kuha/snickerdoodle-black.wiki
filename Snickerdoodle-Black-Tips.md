@@ -77,7 +77,43 @@
     <summary>Add following entry:</summary>
 
   ```device-tree
-
+  &qspi {
+      // QSPI
+      status = "okay";
+      is-dual = <0>;
+      num-cs = <1>;
+      xlnx,qspi-mode = <1>;
+  
+      flash@0 {
+          #address-cells = <1>;
+          #size-cells =<1>;
+          compatible = "jedec,spi-nor";
+          reg = <0>;
+          spi-max-frequency = <50000000>;
+          m25p,fast-read;
+  
+          partition@bootloader {
+              label = "bootloader";
+              reg = <0x0 0xe0000>;
+          };
+          partition@env {
+              label = "env";
+              reg = <0xe0000 0x20000>;
+          };
+          partition@linux {
+              label = "linux";
+              reg = <0x100000 0x500000>;
+          };
+          partition@devicetree {
+              label = "devicetree";
+              reg = <0x600000 0x620000>;
+          };
+          partition@rootfs {
+              label = "rootfs";
+              reg = <0x620000 0x9e0000>;
+          };
+      };
+  };
   ```
   </details>
 
@@ -94,7 +130,19 @@
     <summary>Add following entry:</summary>
 
   ```device-tree
-
+  &spi1 {
+      status = "okay";
+      num-cs = <1>;
+      is-decoded-cs = <0>;
+      #address-cells = <1>;
+      #size-cells = <0>;
+  
+      dev@0 {
+          compatible = "linux,spidev";
+          reg = <0>;
+          spi-max-frequency = <1000000>;
+      };
+  };
   ```
   </details>
 
