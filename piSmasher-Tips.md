@@ -7,7 +7,7 @@
 | Zynq PS  | MIO 20   | MIO 21     |
 | Conn.    | J/P3-11  | J/P3-13    |
 
-### Device tree
+- Device tree
 
   <details>
     <summary>Add the following entry:</summary>
@@ -134,3 +134,51 @@
   </details>
 
 - Plug a USB device (ex. Thumb drive) to one of USB ports & check if LED7 is turned on (orange)
+
+## Ethernet
+
+- Ethernet 0 (ETH1)
+
+| Part     | NRST      | CLK       | MDIO      | MDC       | INTN      | PTP       |
+|:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+| Zynq PS  | MIO19     | L16       | J15       | L17       | MIO26     | J20       |
+| Conn.    | J/P3-6    | JA/PA2-35 | JA/PA2-4  | JA/PA2-37 | J/P3-20   | JA/PA1-29 |
+| 88E15    | 12        | 6         | 5         | 4         | 8         | 9         |
+
+| Part     | RXCLK     | RXDV      | RXDO      | RXD1      | RXD2      | RXD3      |
+|:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+| Zynq PS  | U18       | U19       | V15       | W15       | Y16       | Y17       |
+| Conn.    | JB/PB1-38 | JB/PB1-36 | JB/PB1-32 | JB/PB1-30 | JB/PB1-26 | JB/PB1-24 |
+| 88E15    | 40        | 37        | 38        | 39        | 41        | 42        |
+
+| Part     | TXCLK     | TXEN      | TXDO      | TXD1      | TXD2      | TXD3      |
+|:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+| Zynq PS  | U13       | T15       | V12       | W13       | T12       | U12       |
+| Conn.    | JB/PB1-17 | JB/PB1-18 | JB/PB1-14 | JB/PB1-12 | JB/PB1-8  | JB/PB1-6  |
+| 88E15    | 47        | 2         | 44        | 45        | 48        | 1         |
+
+- Ethernet 1 (ETH2 )
+
+| Part     | NRST      | CLK       | MDIO      | MDC       | INTN      | PTP       |
+|:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+| Zynq PS  | MIO17     | K17       | T19       | J18       | MIO27     | H20       |
+| Conn.    | J/P3-7    | JA/PA2-38 | JB/PB1-4  | JA/PA1-35 | J/P3-18   | JA/PA1-31 |
+| 88E15    | 12        | 6         | 5         | 4         | 8         | 9         |
+
+| Part     | RXCLK     | RXDV      | RXDO      | RXD1      | RXD2      | RXD3      |
+|:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+| Zynq PS  | U14       | U15       | Y14       | W14       | U17       | T16       |
+| Conn.    | JB/PB1-35 | JB/PB1-37 | JB/PB1-31 | JB/PB1-29 | JB/PB1-25 | JB/PB1-23 |
+| 88E15    | 40        | 37        | 38        | 39        | 41        | 42        |
+
+| Part     | TXCLK     | TXEN      | TXDO      | TXD1      | TXD2      | TXD3      |
+|:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+| Zynq PS  | V13       | T14       | R14       | P14       | T10       | T11       |
+| Conn.    | JB/PB1-19 | JB/PB1-20 | JB/PB1-13 | JB/PB1-11 | JB/PB1-7  | JB/PB1-5  |
+| 88E15    | 47        | 2         | 44        | 45        | 48        | 1         |
+
+***
+
+## Audio
+
+- TODO
