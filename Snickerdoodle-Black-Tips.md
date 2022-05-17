@@ -7,7 +7,7 @@
 
 ### Kernel configuration
 
-- Enable ``CFG80211``, ``MAC80211``, ``WL18XX``, ``CONFIG_WLCORE_SDIO``, ``CONFIG_CFG80211_WEXT``
+- Enable ``MAC80211``, ``CFG80211``, ``CFG80211_WEXT``, ``WL18XX``, ``WLCORE_SDIO``
 
 ### Device tree
 
