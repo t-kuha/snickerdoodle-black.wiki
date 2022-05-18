@@ -91,8 +91,8 @@
   - 2: Check GPIO 16 in "USB PHY Reset" (this is used to reset USB3315 (USB2.0 transceiver) & USB2514 (Hub IC))
 
 - Linux Kernel configuration
-  - Enable ``CONFIG_USB_HUB_USB251XB``
-  - Optional: Enable ``CONFIG_FUSE_FS`` to support exFAT file system
+  - Enable ``USB_HUB_USB251XB``
+  - Optional: Enable ``FUSE_FS`` to support exFAT file system
 
 - Device tree
 
