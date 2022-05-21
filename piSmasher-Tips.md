@@ -97,7 +97,7 @@
 - Device tree
 
   <details>
-    <summary>Add following entry:</summary>
+    <summary>Add the following entry:</summary>
 
   ```device-tree
   #include <dt-bindings/gpio/gpio.h>
@@ -177,6 +177,8 @@
 | Conn.    | JB/PB1-19 | JB/PB1-20 | JB/PB1-13 | JB/PB1-11 | JB/PB1-7  | JB/PB1-5  |
 | 88E15    | 47        | 2         | 44        | 45        | 48        | 1         |
 
+- Device tree: __TODO__
+
 ***
 
 ## Audio
@@ -188,4 +190,23 @@
 | Conn.    | J/P3-8    | J/P3-17   | J/P3-19   | JB/PB2-29 | JB/PB2-31 | JB/PB2-37 | JA/PA1-4  | JB/PB2-35 |
 | TLV320   | 31        | 8         | 9         | 4         | 5         | 2         | 3         | 1         |
 
-- Device tree: __TODO__
+- Device tree
+
+  <details>
+    <summary>Add the following entry:</summary>
+
+  ```device-tree
+  &i2c1 {
+      status = "okay";
+      clock-frequency = <100000>;
+      #address-cells = <1>;
+      #size-cells = <0>;
+  
+      tlv320aic310x: tlv320aic310x@18 {
+          compatible = "ti,tlv320aic310x";
+          reg = <0x18>;
+          ai31xx-micbias-vg = <MICBIAS_OFF>;
+          reset-gpios = <&gpio1 18 GPIO_ACTIVE_LOW>;
+      };
+  };
+  </details>
