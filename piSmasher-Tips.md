@@ -45,7 +45,7 @@
 
 ## HDMI TX
 
-- I2C address of TDA19988 (HDMI transmitter): 0x72
+- I2C address of TDA19988 (HDMI transmitter): 0x36
 
 - Control lines:
 
@@ -182,6 +182,8 @@
 ***
 
 ## Audio
+
+- Audio Codec: TLV320AIC3104 (Texas Instruments)
 
 | Part     | NRST      | SCL       | SDA       | DIN       | DOUT      | BCLK      | WCLK      | MCLK      |
 |:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
