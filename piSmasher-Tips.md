@@ -209,4 +209,5 @@
           reset-gpios = <&gpio1 18 GPIO_ACTIVE_LOW>;
       };
   };
+  ```
   </details>
