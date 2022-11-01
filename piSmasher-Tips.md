@@ -204,12 +204,17 @@
       #address-cells = <1>;
       #size-cells = <0>;
   
-      tlv320aic310x: tlv320aic310x@18 {
-          compatible = "ti,tlv320aic310x";
-          reg = <0x18>;
-          ai31xx-micbias-vg = <MICBIAS_OFF>;
-          reset-gpios = <&gpio1 18 GPIO_ACTIVE_LOW>;
-      };
+    tlv320aic310x: tlv320aic310x@18 {
+        compatible = "ti,tlv320aic3104";
+        reg = <0x18>;
+        reset-gpios = <&gpio0 18 GPIO_ACTIVE_LOW>;
+        ai3x-micbias-vg = <MICBIAS_2_0V>; // MicBias Voltage required.
+        ai3x-ocmv = <0>; // Output Common-Mode Voltage selection:
+        AVDD-supply = <&codec_reg_3v3>; // 3.3V
+        IOVDD-supply = <&codec_reg_1v8>; // 1.8V
+        DRVDD-supply = <&codec_reg_1v8>; // 3.3V
+        DVDD-supply = <&codec_reg_3v3>; // 1.8V
+    };
   };
   ```
   </details>
