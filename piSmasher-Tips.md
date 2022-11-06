@@ -138,6 +138,7 @@
 ## Ethernet
 
 - Ethernet 0 (ETH1)
+  - PHY address: 0x0
 
 | Part     | NRST      | CLK       | MDIO      | MDC       | INTN      | PTP       |
 |:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
@@ -157,7 +158,8 @@
 | Conn.    | JB/PB1-17 | JB/PB1-18 | JB/PB1-14 | JB/PB1-12 | JB/PB1-8  | JB/PB1-6  |
 | 88E15    | 47        | 2         | 44        | 45        | 48        | 1         |
 
-- Ethernet 1 (ETH2 )
+- Ethernet 1 (ETH2)
+  - PHY address: 0x0
 
 | Part     | NRST      | CLK       | MDIO      | MDC       | INTN      | PTP       |
 |:--------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
