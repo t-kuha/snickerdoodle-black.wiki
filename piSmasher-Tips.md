@@ -46,7 +46,7 @@
 ## HDMI TX
 
 - I2C address of TDA19988 (HDMI transmitter): 0x36
-
+- Indicator: LED1 (HDMI 5V) & 2 (power good) (green)
 - Control lines:
 
 | Part     | EN        | HS        | VS        | DE        | INT       | LLC (CLK) |
